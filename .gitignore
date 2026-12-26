@@ -1,0 +1,16 @@
+# 运行时生成的个人设置
+settings.ini
+
+# 构建产物 / 临时文件
+bin/
+obj/
+*.pdb
+*.tmp
+*.log
+.vs/
+.idea/
+__pycache__/
+
+# 本地调试截图
+shot_*.png
+*_crop.png
